@@ -1,0 +1,11 @@
+@media print {
+  .notice-bar { background: none; color: #000; border: 1px solid #000; }
+  .site-header { position: static; }
+  .nav-toggle, .site-nav, .menu-controls, .calc, .card__actions, .card__media, .skip-link, .back-to-top, .btn, .btn-row { display: none !important; }
+  body { background: #fff; color: #000; }
+  .card { box-shadow: none; break-inside: avoid; }
+  .grid { grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
+  .site-footer { background: none; color: #000; }
+  .site-footer a { color: #000; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .8em; }
+}

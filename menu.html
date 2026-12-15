@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,follow">
+  <title>電子菜單｜肥滋滋牛肉麵（非官方作品展示）</title>
+  <meta name="description" content="非官方個人作品：肥滋滋牛肉麵外送平台公開菜單整理，含分類、搜尋、排序與預算試算（展示）。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="電子菜單｜肥滋滋牛肉麵（非官方展示作品）">
+  <meta property="og:description" content="非官方個人作品：肥滋滋牛肉麵外送平台公開菜單整理，含分類、搜尋、排序與預算試算（展示）。">
+  <meta property="og:locale" content="zh_TW">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/print.css">
+  <script type="module" src="./assets/js/main.js"></script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <p class="notice-bar"><strong>非官方・個人學習與作品展示</strong>　與店家無隸屬或授權關係，不提供訂位、訂餐或付款。</p>
+  <header class="site-header" id="top" tabindex="-1">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/favicon.svg" alt="" width="36" height="36">
+        <span>肥滋滋牛肉麵<small>FAT BEEF NOODLES・非官方</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span data-toggle-label>選單</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+        <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="menu.html" aria-current="page">電子菜單</a></li>
+        <li><a href="about.html">餐點特色</a></li>
+        <li><a href="location.html">門市資訊</a></li>
+        <li><a href="sources.html">資料來源</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <p class="eyebrow">Menu</p>
+        <h1>電子菜單</h1>
+        <p class="callout"><strong>價格說明：</strong>所有價格皆為 S1 外送平台（Uber Eats）於 2026-12-15 查閱之參考價，<strong>非門市售價</strong>，亦不保證目前供應。門市價格未取得。本頁不提供點餐或付款。</p>
+      </div>
+    </header>
+    <div class="container section">
+      <noscript>
+        <div class="status">
+          <p>電子菜單的搜尋、分類與餐點資料需要啟用 JavaScript。</p>
+          <p>資料出處：S1 外送平台公開菜單（2026-12-15 查閱）。詳見<a href="sources.html">資料來源</a>。</p>
+        </div>
+      </noscript>
+      <div class="menu-layout">
+        <div>
+          <div class="menu-controls" id="menu-controls" role="search" aria-label="菜單搜尋與篩選" hidden>
+            <div class="controls-row">
+              <div class="field">
+                <label for="menu-search">搜尋餐點（中文名、英文名或關鍵字）</label>
+                <input id="menu-search" type="search" autocomplete="off" spellcheck="false" maxlength="50" placeholder="例如：紅燒、豆腐、curry">
+              </div>
+              <div class="field">
+                <label for="menu-sort">排序方式</label>
+                <select id="menu-sort">
+                  <option value="default">預設順序</option>
+                  <option value="price-asc">價格由低到高</option>
+                  <option value="price-desc">價格由高到低</option>
+                </select>
+              </div>
+            </div>
+            <fieldset class="cat-filter" id="category-filter">
+              <legend>分類</legend>
+            </fieldset>
+          </div>
+          <div class="result-bar">
+            <p id="result-count" role="status" aria-live="polite"></p>
+            <button type="button" class="btn btn--ghost btn--small" id="clear-filters" hidden>清除條件</button>
+          </div>
+          <div id="menu-results"></div>
+        </div>
+        <aside class="calc" id="calculator" hidden></aside>
+      </div>
+    </div>
+    <dialog class="dialog" id="item-dialog" aria-labelledby="dialog-title">
+      <button type="button" class="dialog__close" aria-label="關閉詳情">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="footer-disclaimer-title">
+          <h2 id="footer-disclaimer-title">非官方聲明</h2>
+          <p class="footer-disclaimer">本網站為個人前端學習作品，非店家官方網站；與店家無隸屬或授權關係，未提供訂位、訂餐與付款服務。價格為外送平台參考價，非門市售價。</p>
+          <p class="small">資料查閱日期：2026-12-15（非店家確認日期）。插畫與版面為本作品原創設計提案，非店家官方識別。</p>
+        </section>
+        <nav aria-label="頁尾導覽">
+          <h2>網站導覽</h2>
+          <ul>
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="menu.html">電子菜單</a></li>
+            <li><a href="about.html">餐點特色</a></li>
+            <li><a href="location.html">門市資訊</a></li>
+            <li><a href="sources.html">資料來源</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-license-title">
+          <h2 id="footer-license-title">素材與授權</h2>
+          <ul>
+            <li><a href="sources.html#asset-licenses">素材授權紀錄</a></li>
+            <li><a href="sources.html#limitations">資料限制</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 個人前端作品展示。店名與菜色名稱屬原權利人。</p>
+        <a class="back-to-top" href="#top" data-back-to-top>回到頂部 ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

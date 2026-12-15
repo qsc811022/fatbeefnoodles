@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-labelledby="t">
+  <title id="t">原創占位插畫：尚無授權餐點照片</title>
+  <rect width="320" height="200" fill="#F6E7D2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#B88A45" stroke-width="4"><path d="M136 64c-8-10 8-16 0-28"/><path d="M160 60c-8-10 8-16 0-28"/><path d="M184 64c-8-10 8-16 0-28"/></g>
+    <ellipse cx="160" cy="98" rx="76" ry="16" fill="#C9572F" stroke="#30201A" stroke-width="4"/>
+    <path d="M84 98c0 44 34 70 76 70s76-26 76-70" fill="#A5242C" stroke="#30201A" stroke-width="4"/>
+    <path d="M136 166h48l-4 12h-40z" fill="#7B1920" stroke="#30201A" stroke-width="4"/>
+  </g>
+</svg>

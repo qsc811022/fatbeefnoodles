@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" role="img" aria-labelledby="t">
+  <title id="t">原創線條插畫：一碗冒著熱氣的牛肉麵與筷子</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="240" cy="212" r="168" fill="#F6E7D2" stroke="none"/>
+    <g stroke="#B88A45" stroke-width="5" opacity=".9">
+      <path d="M182 120c-16-20 16-34 0-56s14-30 0-46"/>
+      <path d="M240 112c-16-20 16-34 0-56s14-30 0-46"/>
+      <path d="M298 120c-16-20 16-34 0-56s14-30 0-46"/>
+    </g>
+    <g stroke="#30201A" stroke-width="7">
+      <path d="M330 52 210 196"/>
+      <path d="M356 64 228 204"/>
+    </g>
+    <ellipse cx="240" cy="200" rx="164" ry="36" fill="#7B1920" stroke="#30201A" stroke-width="6"/>
+    <ellipse cx="240" cy="198" rx="146" ry="26" fill="#C9572F" stroke="none"/>
+    <g stroke="#FFE3A8" stroke-width="4">
+      <path d="M120 200c20-12 40 12 60 0s40 12 60 0 40 12 60 0 40 12 60 0"/>
+      <path d="M140 210c20-10 40 10 60 0s40 10 60 0 40 10 60 0"/>
+    </g>
+    <g fill="#5A2A1E" stroke="#30201A" stroke-width="4">
+      <path d="M150 186c14-14 42-14 54-2-10 10-40 14-54 2z"/>
+      <path d="M262 180c16-12 44-10 56 4-12 10-42 10-56-4z"/>
+      <path d="M210 196c12-10 34-10 44 0-10 8-34 8-44 0z"/>
+    </g>
+    <g fill="#5E9C4A" stroke="none">
+      <circle cx="196" cy="182" r="5"/><circle cx="244" cy="178" r="4"/><circle cx="300" cy="196" r="5"/><circle cx="178" cy="204" r="4"/>
+    </g>
+    <path d="M76 200c0 92 72 148 164 148s164-56 164-148" fill="#A5242C" stroke="#30201A" stroke-width="6"/>
+    <path d="M110 250c40 22 220 22 260 0" stroke="#FFF8ED" stroke-width="5"/>
+    <g stroke="#FFF8ED" stroke-width="4">
+      <path d="M150 284l14-14 14 14-14 14z"/><path d="M226 296l14-14 14 14-14 14z"/><path d="M302 284l14-14 14 14-14 14z"/>
+    </g>
+    <path d="M186 346h108l-10 24H196z" fill="#7B1920" stroke="#30201A" stroke-width="6"/>
+  </g>
+</svg>

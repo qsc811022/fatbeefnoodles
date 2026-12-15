@@ -1,0 +1,21 @@
+/* 設計提案色彩，非店家官方識別 */
+:root {
+  --brand: #A5242C;
+  --brand-dark: #7B1920;
+  --ink: #30201A;
+  --paper: #FFF8ED;
+  --surface: #FFFFFF;
+  --accent: #B88A45;
+  --muted: #6D5A50;
+  --line: #E4D5C5;
+  --warn-bg: #FFF1D6;
+  --warn-ink: #5C3B00;
+  --error-bg: #FDE8E8;
+  --radius: 12px;
+  --max-width: 1200px;
+  --space: 8px;
+  --header-h: 64px;
+  --font-body: system-ui, -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --shadow: 0 2px 10px rgba(48, 32, 26, .08);
+  --dur: 200ms;
+}

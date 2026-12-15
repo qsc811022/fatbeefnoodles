@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "肥滋滋牛肉麵專門店",
+  "nameEn": "Fat Beef Noodles",
+  "address": "台北市北投區振華街6號",
+  "addressSourceIds": ["S1", "S2"],
+  "phone": "0903-830-288",
+  "phoneSourceId": "S2",
+  "timeZone": "Asia/Taipei",
+  "verifiedByOwner": false,
+  "weeklyHours": null,
+  "closedDays": null,
+  "hoursReferences": [
+    {"sourceId": "S1", "lunch": ["11:30", "14:00"], "dinner": ["17:00", "20:30"]},
+    {"sourceId": "S2", "lunch": ["11:30", "14:00"], "dinner": ["17:30", "20:30"]}
+  ],
+  "exceptions": [],
+  "checkedAt": "2026-12-15",
+  "social": {"website": null, "facebook": null, "instagram": null, "line": null}
+}

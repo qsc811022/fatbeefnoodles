@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-15",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Uber Eats 公開菜單（肥滋滋牛肉麵專門店）",
+      "url": null,
+      "checkedAt": "2026-12-15",
+      "notes": "用於餐點名稱、外送參考價、地址與平台時段。價格為外送平台價，非門市價，亦不保證目前可購買。原始網址未記錄於規格書，待人工查核後補上。"
+    },
+    {
+      "id": "S2",
+      "title": "愛食記店家頁（肥滋滋牛肉麵專門店）",
+      "url": null,
+      "checkedAt": "2026-12-15",
+      "notes": "用於英文店名、地址、公開電話與參考時段。電話待店主確認。原始網址未記錄於規格書，待人工查核後補上。"
+    },
+    {
+      "id": "S3",
+      "title": "2025 年第三方食記",
+      "url": null,
+      "checkedAt": "2026-12-15",
+      "notes": "僅用於歷史餐點特色摘要（熬湯、炙燒牛肉、當時的限量供應方式），不代表現行營業承諾。原始網址未記錄於規格書，待人工查核後補上。"
+    },
+    {
+      "id": "S4",
+      "title": "GitHub Terms for Additional Products and Features — GitHub Pages",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#pages",
+      "checkedAt": "2026-12-15",
+      "notes": "說明 GitHub Pages 不得作為以線上商業交易為主的免費代管，本站因此維持作品展示用途。"
+    },
+    {
+      "id": "S5",
+      "title": "About GitHub Pages",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages",
+      "checkedAt": "2026-12-15",
+      "notes": "靜態網站部署方式參考。"
+    }
+  ]
+}
